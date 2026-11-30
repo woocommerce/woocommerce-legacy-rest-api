@@ -1,5 +1,5 @@
 === WooCommerce Legacy REST API ===
-Contributors: automattic, konamiman
+Contributors: woocommerce, automattic
 Tags: woo, woocommerce, rest api
 Requires at least: 6.2
 Tested up to: 9.5
